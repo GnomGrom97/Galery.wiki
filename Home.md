@@ -35,6 +35,7 @@ the license
 - **Семенов**
 
 ## Трекер задач
+В проекте за авторами закреплены были следующие части задания по разработке решения задания:
 - **Данилин** - activity_main, activity_second, activity_custom, colors.
 - **Семенов** - MainActivity, SecondActivity, string, font_certs, font, item.
 - **Пшеничкин** - MainActivity, SecondActivity, string, font_certs, font, item.
